@@ -7,7 +7,8 @@ venv/
 # local DBs / caches
 vectorstore/
 chroma_db_resume/
-**/__pycache__/
+__pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
+
