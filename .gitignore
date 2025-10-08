@@ -1,5 +1,7 @@
 .env
-
+# venvs
+.venv/
+venv/
 .streamlit/secrets.toml
 
 # local DBs / caches
