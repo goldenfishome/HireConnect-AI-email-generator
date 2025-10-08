@@ -1,0 +1,15 @@
+# venvs
+.venv/
+venv/
+
+# secrets / config
+.env
+.streamlit/secrets.toml
+
+# local DBs / caches
+vectorstore/
+chroma_db_resume/
+**/__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
