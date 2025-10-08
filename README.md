@@ -16,3 +16,18 @@ Streamlit app that scrapes a job post, extracts the key requirements with an LLM
 #### Step 2: Click Submit:
 Generate cold email based on default resume file in resource folder
 ![Home screen](resource/app_after.png)
+
+### Repo Layout
+<pre>
+.
+├── main.py                # Streamlit entry point
+├── chains.py              # LLM chains: extraction + email writer
+├── portfolio.py           # resume vector store 
+├── utils.py               # helpers (e.g., clean_text)
+├── resource/
+│   └── SJ_Resume.pdf      # your resume (PDF)
+├── requirements.txt
+└── .gitignore
+
+</pre>
+
